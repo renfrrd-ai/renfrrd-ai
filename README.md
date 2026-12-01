@@ -27,12 +27,17 @@
 
 Pick a word and the map shows how it relates to similar words in its own language, and to its closest matches in the other one. Two languages side by side, one web of meaning. It's still an early idea, and I'm figuring out the shape of it as I go.
 
+**Misconception Detector:** when a student gets a math question wrong, *why*? 🧮
+
+An ML system that looks at a wrong answer and diagnoses the misconception behind it, trained on real student data from Eedi. Building it this December.
+
 ---
 
 ### 🚀 Featured projects
 
 | | Project | What it does | Built with |
 |:-:|:--|:--|:--|
+| 📦 | **[Unstakd](https://unstakd.com)** · *live* | My own deployment platform, like Vercel or Railway: deployments, databases and custom domains in one place. Hosts 5 of my projects on a single server | — |
 | 🎓 | **[uofthub](https://uofthub.com)** | Open-source platform where U of T students across every faculty share projects, research and creative work | — |
 | ✏️ | **[Penciil](https://www.penciil.com)** | Assessment infrastructure for schools and universities: test creation, auto-grading and analytics | React · Node · PostgreSQL · Redis · Docker |
 | 🧩 | **[devtool.fyi](https://devtool.fyi)** | A curated hub of developer tools worth knowing about | — |
