@@ -38,6 +38,7 @@ An ML system that looks at a wrong answer and diagnoses the misconception behind
 | | Project | What it does | Built with |
 |:-:|:--|:--|:--|
 | 📦 | **[Unstakd](https://unstakd.com)** · *live* | My own deployment platform, like Vercel or Railway: deployments, databases and custom domains in one place. Hosts 5 of my projects on a single server | — |
+| 🧬 | **[Neural Network Visualizer](https://ml.renfred.dev)** · *live* | Interactive, textbook-style explainer for neural networks: watch CNN kernels slide over images, pooling, RNNs and dense nets step by step ([code](https://github.com/renfrrd-ai/nn-visualizer)) | — |
 | 🎓 | **[uofthub](https://uofthub.com)** | Open-source platform where U of T students across every faculty share projects, research and creative work | — |
 | ✏️ | **[Penciil](https://www.penciil.com)** | Assessment infrastructure for schools and universities: test creation, auto-grading and analytics | React · Node · PostgreSQL · Redis · Docker |
 | 🧩 | **[devtool.fyi](https://devtool.fyi)** | A curated hub of developer tools worth knowing about | — |
